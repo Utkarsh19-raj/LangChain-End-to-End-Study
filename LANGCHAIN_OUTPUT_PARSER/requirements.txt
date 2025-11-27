@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-huggingface
+langchain-community
+
+transformers
+huggingface-hub
+tokenizers
+
+python-dotenv
+requests
+
+pydantic
+pydantic-core
+
+numpy
+pandas

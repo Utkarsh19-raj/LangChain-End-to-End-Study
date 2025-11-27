@@ -1,0 +1,15 @@
+# Langchain core library
+langchain
+langchain-core
+langchain_core.messages
+
+### Huggingface interface
+langchain-huggingface
+transformers
+huggingface-hub
+
+
+
+
+# Environment variable management
+python-dotenv
